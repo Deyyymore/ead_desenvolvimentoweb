@@ -1,0 +1,9 @@
+// .sequelizerc
+const path = require('path');
+
+module.exports = {
+  config: path.resolve(__dirname, 'src/module/blog/config/database.cjs'),
+  modelsPath: path.resolve(__dirname, 'src/module/blog/model'),
+  migrationsPath: path.resolve(__dirname, 'src/module/blog/migration'),
+  seedersPath: path.resolve(__dirname, 'src/module/blog/seeders')
+};
